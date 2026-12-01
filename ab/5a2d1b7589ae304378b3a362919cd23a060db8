@@ -1,0 +1,16 @@
+docs/source/index.rst
+  h_a538dbdfd6ed70 21
+docs/source/use_op/op_index_rebuild.rst
+  h_a538dbdfd6ed70 1-258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab5a2d1b7589ae304378b3a362919cd23a060db8",
+  "prompts": {},
+  "humans": {
+    "h_a538dbdfd6ed70": {
+      "author": "zhouzhenni.1 <zhouzhenni.1@jd.com>"
+    }
+  }
+}
