@@ -1,0 +1,14 @@
+docs/source/index.rst
+  h_a538dbdfd6ed70 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33bcb2644363355a0d3e7a863a7a11302e016dd6",
+  "prompts": {},
+  "humans": {
+    "h_a538dbdfd6ed70": {
+      "author": "zhouzhenni.1 <zhouzhenni.1@jd.com>"
+    }
+  }
+}
